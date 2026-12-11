@@ -481,7 +481,8 @@ const ICONS = {
       dl.setAttribute("download", "Aryan-Sahoo-Resume.pdf");
       $("rs-actions").appendChild(dl);
     };
-    if (PROFILE.resume) show(PROFILE.resume, true);
+    // ?v= forces browsers to fetch the latest resume.pdf instead of an old cached copy; change it whenever you upload a new resume
+    if (PROFILE.resume) show(PROFILE.resume + "?v=2026-12-11", true);
   })();
 
   const ch = (icon, label, value, href, external) => { const a = make("a", "channel", '<span class="ring">' + icon + '</span><span>' + label + '</span><small>' + value + '</small>', href); if (external) ext(a); $("channels").appendChild(a); };
